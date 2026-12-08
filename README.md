@@ -1,9 +1,9 @@
 # ¿Dónde está la historia?
 
 [![Pruebas](https://github.com/ygallardops/donde-esta-la-historia/actions/workflows/pruebas.yml/badge.svg)](https://github.com/ygallardops/donde-esta-la-historia/actions/workflows/pruebas.yml)
-[![Licencia MIT](https://img.shields.io/badge/licencia-MIT-blue.svg)](LICENSE)
-![Google Apps Script](https://img.shields.io/badge/Google%20Apps%20Script-4285F4?logo=google&logoColor=white)
-![Sin dependencias](https://img.shields.io/badge/dependencias-0-brightgreen)
+[![Licencia MIT](.github/badges/licencia-mit.svg)](LICENSE)
+![Google Apps Script](.github/badges/google-apps-script.svg)
+![Sin dependencias](.github/badges/sin-dependencias.svg)
 
 Herramienta para apoyar el control de préstamos de historias clínicas físicas según la NTS N.° 139-MINSA/2018/DGAIN, «Norma Técnica de Salud para la Gestión de la Historia Clínica».
 
