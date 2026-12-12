@@ -25,6 +25,7 @@ Las capturas de este documento usan datos ficticios.
 - [Demostración](#demostración)
 - [Estructura](#estructura)
 - [Pruebas](#pruebas)
+- [Autor](#autor)
 - [Licencia](#licencia)
 
 ## Cómo funciona
@@ -185,6 +186,10 @@ node --test
 ```
 
 GitHub Actions las ejecuta en cada push y pull request.
+
+## Autor
+
+Yerson Gallardo. Más proyectos y casos de estudio en [yersongallardo.com](https://yersongallardo.com/).
 
 ## Licencia
 
